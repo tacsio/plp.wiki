@@ -7,7 +7,7 @@ Em Ruby há formas distintas para adicionar funcionalidades de módulos:
 * **extend**: adiciona métodos e consantes do módulo à classe destino.
 
 ```ruby
-  ClasseA.extend(Mod1)
+ClasseA.extend(Mod1)
 ```
 ClasseA passa a ter os métodos de Mod1 como métodos de classe / abstratos.
 
