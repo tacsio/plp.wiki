@@ -13,6 +13,7 @@ module Foo
 end
 ```
 
+***
 * **extend**: adiciona métodos e consantes do módulo à classe destino.
 
 ```ruby
