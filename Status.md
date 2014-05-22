@@ -6,7 +6,7 @@
 
 :large_blue_circle: Definição da BNF 
 
-:large_blue_circle: Apresentação Parcial
+:white_check_mark: Apresentação Parcial
 
 :red_circle: Implementação do parser
 
