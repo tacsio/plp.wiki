@@ -23,7 +23,7 @@ class Bar
 end
 ```
 
-A classeBar passa a ter os métodos de Foo como métodos de instância.
+A classe Bar passa a ter os métodos de Foo como métodos de instância.
 
 ```ruby
 Bar.say_hello
