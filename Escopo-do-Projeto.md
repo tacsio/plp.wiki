@@ -4,23 +4,40 @@ Módulos são conjuntos de métodos e constantes que podem ser aplicados a class
 
 Em Ruby há formas distintas para adicionar funcionalidades de módulos:
 
+Considere o seguinte módulo:
+```ruby
+module Foo
+  def say_hello
+    puts 'Hello World!'
+  end
+end
+```
+
 * **extend**: adiciona métodos e consantes do módulo à classe destino.
 
 ```ruby
-ClasseA.extend(Mod1)
+class Bar
+  extend Foo
+end
 ```
-ClasseA passa a ter os métodos de Mod1 como métodos de classe / abstratos.
+Bar passa a ter os métodos de Foo como métodos de classe.
 
 ```ruby
-obj1.extend(Mod1)
-```
-obj1 recebe os métodos de Mod1 como métodos de instância, mas outras instâncias dest objeto não terão estes métodos. 
+Bar.say_hello
+# Hello World!
 
+Bar.new.say_hello
+# NoMethodError: undefined method ‘say_hello’ for #<Bar:0x1e708>
+```
 ***
 
 * **include**: na definição de uma classe, um include de módulo faz com que todas as instâncias tenham os métodos do módulo.
+
 ```ruby
-Class Klazz
-  Include Mod
-end
+Bar.say_hello
+# NoMethodError: undefined method ‘say_hello’ for Bar:Class
+
+Bar.new.say_hello
+# Hello World!
 ```
+A classeBar passa a ter os métodos de Foo como métodos de instância.
