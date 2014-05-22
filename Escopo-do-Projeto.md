@@ -14,6 +14,19 @@ end
 ```
 
 ***
+
+* **include**: na definição de uma classe, um include de módulo faz com que todas as instâncias tenham os métodos do módulo.
+
+```ruby
+Bar.say_hello
+# NoMethodError: undefined method ‘say_hello’ for Bar:Class
+
+Bar.new.say_hello
+# Hello World!
+```
+A classeBar passa a ter os métodos de Foo como métodos de instância.
+
+***
 * **extend**: adiciona métodos e consantes do módulo à classe destino.
 
 ```ruby
@@ -30,15 +43,3 @@ Bar.say_hello
 Bar.new.say_hello
 # NoMethodError: undefined method ‘say_hello’ for #<Bar:0x1e708>
 ```
-***
-
-* **include**: na definição de uma classe, um include de módulo faz com que todas as instâncias tenham os métodos do módulo.
-
-```ruby
-Bar.say_hello
-# NoMethodError: undefined method ‘say_hello’ for Bar:Class
-
-Bar.new.say_hello
-# Hello World!
-```
-A classeBar passa a ter os métodos de Foo como métodos de instância.
