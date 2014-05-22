@@ -34,7 +34,7 @@ Bar.new.say_hello
 ```
 
 ***
-* **extend**: adiciona métodos e consantes do módulo à classe destino.
+* **extend**: adiciona métodos e constantes do módulo à classe destino.
 
 ```ruby
 class Bar
