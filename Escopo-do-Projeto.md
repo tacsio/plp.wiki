@@ -1,4 +1,4 @@
-## Estender linguagem OO2 com conceito de MÓDULO da linguagem RUBY.
+### Estender linguagem OO2 com conceito de Módulo da linguagem Ruby.
 
 Módulos são conjuntos de métodos e constantes que podem ser aplicados a classes, permitindo assim uma alternativa de herança múltipla por meio de uma forma controlada de adicionar funcionalidades às classes.
 
