@@ -18,13 +18,20 @@ end
 * **include**: na definição de uma classe, um include de módulo faz com que todas as instâncias tenham os métodos do módulo.
 
 ```ruby
+class Bar
+  include Foo
+end
+```
+
+A classeBar passa a ter os métodos de Foo como métodos de instância.
+
+```ruby
 Bar.say_hello
 # NoMethodError: undefined method ‘say_hello’ for Bar:Class
 
 Bar.new.say_hello
 # Hello World!
 ```
-A classeBar passa a ter os métodos de Foo como métodos de instância.
 
 ***
 * **extend**: adiciona métodos e consantes do módulo à classe destino.
