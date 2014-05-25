@@ -2,7 +2,7 @@
 
 :white_check_mark: Definição do escopo do projeto
 
-:large_blue_circle: Estudo da Linguagem OO2 Atual
+:large_blue_circle: Estudo das Linguagens OO1 e OO2
 
 :large_blue_circle: Definição da BNF 
 
