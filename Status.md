@@ -8,7 +8,7 @@
 
 :white_check_mark: Apresentação Parcial
 
-:red_circle: Implementação do parser
+:large_blue_circle: Implementação do parser
 
 :red_circle: Desenvolvimento da funcionalidade
 
