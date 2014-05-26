@@ -71,7 +71,7 @@ DecProcedimento ::= "proc" Id "(" ListaDeclaracaoParametro ")" "{" Comando "}"
 DecModulo ::= "module" Id "{" DecConstante ";" DecProcedimento "}"
 
 UsaModulo ::= "include" ListaId [“;” UsaModulo]
-		| "extends" ListaId [“;” UsaModulo]
+	      | "extends" ListaId [“;” UsaModulo]
 
 ListaId ::= Id | Id "," ListaId					
 
