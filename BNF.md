@@ -57,7 +57,7 @@ ListaDeclaracaoOO := DecClasse
                    	| DecModulo "," ListaDeclaracaoOO
 
 DecClasse ::= "classe" Id ["extends"  Id] "{" DecVariavel ";" DecConstrutor "," DecProcedimento "}"
-				| "classe" Id ["extends"  Id] "{" ChamadaModulo ";" DecVariavel ";" DecConstrutor "," DecProcedimento "}"
+				| "classe" Id ["extends"  Id] "{" UsaModulo";" DecVariavel ";" DecConstrutor "," DecProcedimento "}"
 
 DecConstrutor := Id "(" ListaDeclaracaoParametro ")" "{" Comando "}"
 
@@ -70,8 +70,8 @@ DecProcedimento ::= "proc" Id "(" ListaDeclaracaoParametro ")" "{" Comando "}"
 
 DecModulo ::= "module" Id "{" DecConstante ";" DecProcedimento "}"
 
-ChamadaModulo ::= "include" ListaId
-					| "extends" ListaId
+UsaModulo ::= "include" ListaId [“;” UsaModulo]
+					| "extends" ListaId [“;” UsaModulo]
 
 ListaId ::= Id | Id "," ListaId					
 
