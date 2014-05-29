@@ -4,13 +4,13 @@
 
 :large_blue_circle: Estudo das Linguagens OO1 e OO2
 
-:large_blue_circle: Definição da BNF 
+:white_check_mark: Definição da BNF 
 
 :white_check_mark: Apresentação Parcial
 
-:large_blue_circle: Implementação do parser
+:white_check_mark: Implementação do parser
 
-:red_circle: Desenvolvimento da funcionalidade
+:large_blue_circle: Desenvolvimento da funcionalidade
 
 :red_circle: Apresentação Final
 
