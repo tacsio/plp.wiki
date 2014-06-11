@@ -75,8 +75,8 @@ UsaModulo ::= "include" ListaId [“;” UsaModulo]
 
 ListaId ::= Id | Id "," ListaId					
 
-DecConstante ::= Tipo Id "=" Valor
-			| Tipo Id "=" Valor "," DecConstante
+DecConstante ::= TipoPrimitivo Id "=" Valor
+			| TipoPrimitivo Id "=" Valor "," DecConstante
 
 ListaDeclaracaoParametro ::= Tipo Id | Tipo Id "," ListaDeclaracaoParametro
 
