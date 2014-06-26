@@ -10,9 +10,9 @@
 
 :white_check_mark: Implementação do parser
 
-:large_blue_circle: Desenvolvimento da funcionalidade
+:white_check_mark: Desenvolvimento da funcionalidade
 
-:red_circle: Apresentação Final
+:large_blue_circle: Apresentação Final
 
 ***
 ##### Legenda
