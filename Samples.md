@@ -247,3 +247,42 @@
 	}
 }
 ```
+### Sample 4
+```
+{
+	module Aritmetica {
+	
+		proc soma(int x, int y){
+			write(x + y)
+		}
+	},
+	
+	module Texto {
+		
+		proc tamanho(string texto){
+			write(length texto)
+		}
+	},
+	
+	classe Teste  {
+		include Aritmetica;
+		include Texto;
+
+		int valor = 0;
+ 
+		Teste(int i){
+			this.valor := i
+		},
+ 
+		proc print() {
+			write(this.valor)
+		}
+ 
+	};
+ 	
+	{
+		Teste cont := new Teste(1);
+		cont.soma(1, 1);
+		cont.tamanho("abc")
+	}
+}
