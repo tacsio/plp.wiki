@@ -123,7 +123,7 @@
 	},
 	classe TvLCD extends Tv{
 	
-a		boolean fullHD = true;
+		boolean fullHD = true;
 		
 		TvLCD(boolean ligado, int voltagem, int canal, int volume, boolean fullHD){
 			this.ligado := ligado;
