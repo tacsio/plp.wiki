@@ -51,10 +51,8 @@ LeftExpression ::= Id | AcessoAtributo
 
 AcessoAtributo ::= LeftExpression.Id | this.Id
 
-ListaDeclaracaoOO := DecClasse
-                   	| DecClasse "," ListaDeclaracaoOO
-                   	| DecModulo
-                   	| DecModulo "," ListaDeclaracaoOO
+ListaDeclaracaoOO := DecClasse [“,” ListaDeclaracaoOO]
+                   	| DecClasse [“,” ListaDeclaracaoOO]
 
 DecClasse ::= "classe" Id ["extends"  Id] "{" DecVariavel ";" DecConstrutor "," DecProcedimento "}"
 				| "classe" Id ["extends"  Id] "{" UsaModulo";" DecVariavel ";" DecConstrutor "," DecProcedimento "}"
@@ -75,8 +73,7 @@ UsaModulo ::= "include" ListaId [“;” UsaModulo]
 
 ListaId ::= Id | Id "," ListaId					
 
-DecConstante ::= TipoPrimitivo Id "=" Valor
-			| TipoPrimitivo Id "=" Valor "," DecConstante
+DecConstante ::= TipoPrimitivo Id "=" Valor [“;” DecConstante]
 
 ListaDeclaracaoParametro ::= Tipo Id | Tipo Id "," ListaDeclaracaoParametro
 
