@@ -123,8 +123,6 @@
     classe Tv extends Eletrodomestico{
         include Teste2;
 
-		string constanteTeste = "VAR",
-		
         int canal = 3,
         int volume = 0;
 
