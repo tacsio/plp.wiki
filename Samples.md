@@ -221,6 +221,7 @@
 
 ### Sample 3
 ```
+{
 
 module Teste {
 
@@ -246,4 +247,6 @@ classe Contador  {
     Contador cont := new Contador(1);
     write(Contador.constanteTeste); 
     write(cont.constanteTeste)
+}
+
 }
