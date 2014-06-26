@@ -212,7 +212,7 @@
 		write(tvLCD.constanteTeste2);
 		write(tvLCD.constanteTeste3);
 		write("-------------------");
-		write("-------------------");
+		write("-------------------")
 		
 	}
 }
