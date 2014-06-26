@@ -49,28 +49,26 @@
 
 	module Teste {
 	
-		int constanteTeste = 2;
+		string constanteTeste = "constante from module Teste";
 		
-		proc printFromModule(int i){
-			write(constanteTeste+i)
+		proc printFromModule(){
+			write(constanteTeste)
 		}
 		
 	} ,
 	
 	module Teste2 {
 	
-		int constanteTeste2 = 40;
+		string constanteTeste2 = "constante from module Teste2";
 		
-		proc printFromModule2(int i){
-			write(constanteTeste2+i)
+		proc printFromModule2(){
+			write(constanteTeste2)
 		}
 		
 	} ,
 	
 	module Teste3 {
-	
-		int constanteTeste3 = 51;
-		
+		string constanteTeste3 = "constante from module Teste3";
 	} ,
 	
 	classe Eletrodomestico{
@@ -97,7 +95,6 @@
 	},
 	classe Tv extends Eletrodomestico{
 		include Teste2;
-		
 		
 		int canal = 3,
 		int volume = 0;
@@ -126,7 +123,7 @@
 	},
 	classe TvLCD extends Tv{
 	
-		boolean fullHD = true;
+a		boolean fullHD = true;
 		
 		TvLCD(boolean ligado, int voltagem, int canal, int volume, boolean fullHD){
 			this.ligado := ligado;
@@ -141,20 +138,54 @@
 		},
 		
 		proc print(){
-			write(this.constanteTeste)
+			write(this.constanteTeste);
+			write(this.constanteTeste2);
+			write(this.constanteTeste3)
 		}
 	};
 	{
-		TvLCD tvLCD := new TvLCD(false,110,13,20, true);	
-		tvLCD.imprimeEstado();write("------------------------");		
-		tvLCD.imprimeEstadoTv();write("------------------------");		
-		tvLCD.imprimeEstadoTvLCD();
-		tvLCD.print();write("-------------------");
-		tvLCD.printFromModule(20);write("-------------------");
-		tvLCD.printFromModule2(2);write("-------------------");
-		write(tvLCD.constanteTeste);write("-------------------");
-		write(tvLCD.constanteTeste2);write("-------------------");
-		write(tvLCD.constanteTeste3)
+	
+		TvLCD tvLCD := new TvLCD(false,110,13,20, true);
+		
+		write("");
+		write("imprime estado eletrodomestico");	
+		tvLCD.imprimeEstado();
+		write("------------------------");
+		write("------------------------");
+		
+		write("imprime estado TV");		
+		tvLCD.imprimeEstadoTv();
+		write("------------------------");
+		write("------------------------");
+				
+		write("imprime estado TV LCD");
+		tvLCD.imprimeEstadoTvLCD()
+		;write("------------------------");
+		write("------------------------");
+		
+		write("imprime acesso constantes modulos this");
+		tvLCD.print();
+		write("-------------------");
+		write("-------------------");
+		
+		
+		write("executa metodo modulo 1");
+		tvLCD.printFromModule();
+		write("-------------------");
+		write("------------------------");
+		
+		write("executa metodo modulo 2");
+		tvLCD.printFromModule2();
+		write("-------------------");
+		write("------------------------");
+		
+		
+		write("acesso atributos dos modulos");
+		write(tvLCD.constanteTeste);
+		write(tvLCD.constanteTeste2);
+		write(tvLCD.constanteTeste3);
+		write("-------------------");
+		write("-------------------");
 		
 	}
 }
