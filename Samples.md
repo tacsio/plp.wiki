@@ -217,3 +217,32 @@
 	}
 }
 ```
+
+### Sample 3
+```
+
+module Teste {
+
+    int constanteTeste = 2;
+     }
+
+classe Contador  {
+    extends Teste;
+
+    int constanteTeste = 13,
+    int valor = 0;
+ 
+    Contador(int i){
+       this.valor := i
+    },
+ 
+    proc print() {
+	write(this.valor)
+    }
+}
+
+{
+    Contador cont := new Contador(1);
+    write(Contador.constanteTeste); 
+    write(cont.constanteTeste)
+}
