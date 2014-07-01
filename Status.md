@@ -12,7 +12,7 @@
 
 :white_check_mark: Desenvolvimento da funcionalidade
 
-:large_blue_circle: Apresentação Final
+:white_check_mark: Apresentação Final
 
 ***
 ##### Legenda
